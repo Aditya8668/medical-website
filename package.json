@@ -1,5 +1,5 @@
 {
-  "name": "bpointer-medical",
+  "name": "Aarambh-medical",
   "version": "1.0.0",
   "scripts": {
     "dev": "vite --port 5173 --strictPort",

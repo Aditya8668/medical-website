@@ -1,4 +1,4 @@
-# Bpointer Medical
+# Aarambh Medical
 
 Use Node 22.16+ and npm ci. Run npm run dev at http://localhost:5173 and npm test in another terminal with Google Chrome installed. Run npm run build and serve dist at the domain root with a fallback to index.html for /privacy, /terms and /disclaimer. Use npm run preview to inspect the build. Set TEST_URL to the preview origin to test it.
 

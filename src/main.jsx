@@ -110,7 +110,7 @@ function Logo() {
   return (
     <a className="logo" href="/#home">
       <img width="44" height="44" src="/mark.svg" alt="" />
-      Bpointer<span>Medical</span>
+      Aarambh<span>Medical</span>
     </a>
   );
 }
@@ -223,7 +223,7 @@ function Hero() {
           </h1>
           <p>
             {t(
-              "Bpointer Medical brings medicines, healthcare essentials and personal care closer to you and your family.",
+              "Aarambh Medical brings medicines, healthcare essentials and personal care closer to you and your family.",
               "बीपॉइंटर मेडिकलमध्ये आपल्या कुटुंबासाठी औषधे, आरोग्य साधने आणि वैयक्तिक निगेच्या वस्तू एकाच ठिकाणी पहा.",
               "बीपॉइंटर मेडिकल में आपके और आपके परिवार के लिए दवाइयाँ, स्वास्थ्य उपकरण और व्यक्तिगत देखभाल का सामान एक ही जगह पर उपलब्ध हैं।",
             )}
@@ -477,7 +477,7 @@ function Story() {
           <div>
             <h2>
               {t(
-                "About Bpointer Medical",
+                "About Aarambh Medical",
                 "बीपॉइंटर मेडिकलविषयी",
                 "बीपॉइंटर मेडिकल के बारे में",
               )}
