@@ -1,0 +1,102 @@
+{
+  "name": "Bpointer Medical",
+  "address": null,
+  "phone": null,
+  "whatsapp": null,
+  "email": null,
+  "hours": null,
+  "pharmacist": null,
+  "registration": null,
+  "licence20": null,
+  "licence21": null,
+  "gstin": null,
+  "categories": [
+    ["Medicines", "औषधे", "दवाइयाँ"],
+    ["Healthcare", "आरोग्य साधने", "स्वास्थ्य उपकरण"],
+    ["Personal Care", "वैयक्तिक निगा", "व्यक्तिगत देखभाल"],
+    ["First Aid", "प्रथमोपचार", "प्राथमिक उपचार"],
+    ["Baby Care", "बाळाची निगा", "शिशु देखभाल"],
+    ["Wellness", "निरोगी जीवन", "सेहत"]
+  ],
+  "products": [
+    {
+      "category": 0,
+      "name": ["Sample tablet A", "नमुना गोळी अ", "नमूना गोली ए"],
+      "composition": ["Sample ingredient A", "नमुना घटक अ", "नमूना घटक ए"],
+      "manufacturer": "Example Labs A",
+      "strength": "500 mg",
+      "pack": "10",
+      "mrp": 35,
+      "price": 32,
+      "rx": true,
+      "stock": true
+    },
+    {
+      "category": 0,
+      "name": ["Sample tablet B", "नमुना गोळी ब", "नमूना गोली बी"],
+      "composition": ["Sample ingredient B", "नमुना घटक ब", "नमूना घटक बी"],
+      "manufacturer": "Example Labs B",
+      "strength": "10 mg",
+      "pack": "15",
+      "mrp": 60,
+      "price": 60,
+      "rx": true,
+      "stock": false
+    },
+    {
+      "category": 1,
+      "name": ["Blood pressure monitor", "रक्तदाब मापक", "रक्तचाप मापक"],
+      "composition": ["Monitor and cuff", "यंत्र आणि पट्टा", "मॉनिटर और कफ़"],
+      "manufacturer": "Example Devices",
+      "pack": "1",
+      "mrp": 1800,
+      "price": 1690,
+      "stock": true
+    },
+    {
+      "category": 2,
+      "name": ["Skin care set", "त्वचेची निगा संच", "त्वचा देखभाल किट"],
+      "composition": ["Lotion and cream", "लोशन व क्रीम", "लोशन और क्रीम"],
+      "manufacturer": "Example Care",
+      "pack": "200 ml + 50 ml",
+      "mrp": 450,
+      "price": 425,
+      "stock": true
+    },
+    {
+      "category": 3,
+      "name": ["First aid kit", "प्रथमोपचार पेटी", "प्राथमिक उपचार किट"],
+      "composition": ["Bandages and gauze", "पट्ट्या व गॉज", "पट्टियाँ और गॉज़"],
+      "manufacturer": "Example Care",
+      "pack": "1",
+      "mrp": 350,
+      "price": 330,
+      "stock": true
+    },
+    {
+      "category": 4,
+      "name": ["Baby gift set", "बाळासाठी भेट संच", "शिशु उपहार सेट"],
+      "composition": [
+        "Feeding bottle and toy",
+        "दुधाची बाटली व खेळणे",
+        "दूध की बोतल और खिलौना"
+      ],
+      "manufacturer": "Example Kids",
+      "pack": "2",
+      "mrp": 600,
+      "price": 580,
+      "stock": false
+    },
+    {
+      "category": 5,
+      "name": ["Vitamin capsules", "जीवनसत्त्व कॅप्सूल", "विटामिन कैप्सूल"],
+      "composition": ["Vitamin E", "जीवनसत्त्व ई", "विटामिन ई"],
+      "manufacturer": "Example Wellness",
+      "strength": "10 mg",
+      "pack": "30",
+      "mrp": 250,
+      "price": 240,
+      "stock": true
+    }
+  ]
+}

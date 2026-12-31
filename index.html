@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bpointer Medical | Local Pharmacy in Maharashtra</title>
+    <meta
+      name="description"
+      content="Explore the Bpointer Medical pharmacy catalogue, in-store services and contact information in Maharashtra, India. Available in English, Marathi and Hindi."
+    />
+    <meta name="theme-color" content="#00886b" />
+    <script>
+      const preferredTheme = localStorage.getItem("theme");
+      document.documentElement.dataset.theme =
+        preferredTheme === "dark" ||
+        (preferredTheme !== "light" &&
+          matchMedia("(prefers-color-scheme: dark)").matches)
+          ? "dark"
+          : "light";
+    </script>
+    <link rel="icon" href="/mark.svg" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Pharmacy",
+        "name": "Bpointer Medical",
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "Maharashtra",
+          "addressCountry": "IN"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
